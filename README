@@ -1,0 +1,19 @@
+# Di dalam folder study case ini sudah berisi kumpulan berkas yang dibutuhkan
+# 1. Analisis 
+    # Jika ingin mencobanya anda bisa langsung menjalankannya di google colab atau di jupyter notebook file bernama 'Study_Case.ipynb'
+    # File yang di uji yaitu Study Case DA.xlsx, anda tinggal mengesuaikan penyimpanan file anda
+    # File dengan format csv.rar, berisi file berbentuk csv yang di hasilkan dari pengujian 
+# 2. SQL Supabase
+    # Jika ingin mencoba menjalankannya, anda bisa langsung mencobanya di supabase
+    # Untuk filenya ada di sql.rar itu berisi query sql
+    # Dan ada gambar hasil dari relasi berbentuk png
+# 3. Pembuatan Aplikasi 
+    # Untuk pembuatan apliksi menggunakan streamlit dari python
+    # Jika anda ingin mencobanya ada beberapa langkah yang harus di install
+        # python -m pip install --upgarde pip
+        # pip install streamlit (library UI)
+        # pip install pandas (library manipulasi data)
+        # pip install plotly (visualisasi interaktif)
+        # pip install sqlalchemy (menghubungkan database)
+        # pip install openai (mangakses API OpenAI)
+        # stremlit run app.py (untuk menjalankan aplikasinya)
